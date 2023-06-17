@@ -1,8 +1,8 @@
-This app applies [clean architecture] principles to organise code, in order to ensure the codebase is easy to reason about, test and change.
+This app applies [clean architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html) principles to organise code, in order to ensure the codebase is easy to reason about, test and change.
 
 There are a few key tools and principles of note.
 
-## Domain logic
+## Application tiers
 
 As per a typical clean architecture, the API code is organised into tiers applying the dependency rule, that is: source code dependencies can only point inwards. The API is divided into the following tiers:
 
@@ -10,6 +10,8 @@ As per a typical clean architecture, the API code is organised into tiers applyi
 2. Use cases (the domain logic).
 3. Data (serialization and deserialization to a DynamoDB database).
 4. The application itself.
+
+## Implementation
 
 A few notes regarding the specifics in this codebase:
 
